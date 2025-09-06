@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blog - Yogurt Alimentos Funcionales</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+<body>
+
+  <div class="nav-overlay" id="nav-overlay"></div>
+
+  <header class="header">
+    <div class="header-container">
+      <div class="logo-container">
+        <a href="index.html">
+          <img src="logo - AlimentosFuncionales.png" alt="Yogurt Logo" class="logo" />
+        </a>
+      </div>
+
+      <nav class="nav" id="main-nav">
+        <a href="index.html#inicio">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="index.html#beneficios">Beneficios</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="index.html#nosotros">Nosotros</a>
+        <a href="index.html#contacto">Contacto</a>
+        <div class="cta-container-mobile">
+          <a href="https://wa.me/595972113955" class="cta-button" target="_blank">Pedir Ahora</a>
+        </div>
+      </nav>
+      
+      <div class="header-actions">
+        <!-- Hamburger Menu Toggle -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+          <span class="hamburger"></span>
+        </button>
+        
+        <!-- No hay carrito en esta página, pero el botón CTA sí -->
+        <div class="cta-container cta-desktop">
+          <a href="https://wa.me/595972113955" class="cta-button" target="_blank">Pedir Ahora</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: 120px;">
+    <section id="blog" class="blog-section">
+      <div class="container">
+        <h2 data-aos="fade-up">Nuestro Blog Nutricional</h2>
+        <p class="blog-subtitle" data-aos="fade-up" data-aos-delay="100">Consejos, recetas y secretos para una vida más saludable con Macarena Lozada</p>
+        
+        <div class="blog-grid">
+          <!-- Artículo 1 -->
+          <article class="blog-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="blog-imagen-placeholder">
+              <div class="blog-placeholder-content"><p>Imagen del artículo</p></div>
+            </div>
+            <div class="blog-contenido">
+              <div class="blog-categoria">Nutrición</div>
+              <h3>¿Por qué elegir yogurt funcional?</h3>
+              <p>Descubrí cómo los probióticos naturales pueden transformar tu salud digestiva y fortalecer tu sistema inmunológico.</p>
+              <div class="blog-meta">
+                <span class="blog-fecha">15 Mar 2024</span>
+                <span class="blog-tiempo">5 min lectura</span>
+              </div>
+              <a href="articulo.html" class="blog-leer-mas">Leer más</a>
+            </div>
+          </article>
+  
+          <!-- Artículo 2 -->
+          <article class="blog-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="blog-imagen-placeholder">
+              <div class="blog-placeholder-content"><p>Imagen de receta</p></div>
+            </div>
+            <div class="blog-contenido">
+              <div class="blog-categoria">Recetas</div>
+              <h3>Bowl de desayuno saludable</h3>
+              <p>Aprende a preparar un desayuno nutritivo y delicioso usando nuestro yogurt funcional de arándanos.</p>
+              <div class="blog-meta">
+                <span class="blog-fecha">12 Mar 2024</span>
+                <span class="blog-tiempo">8 min lectura</span>
+              </div>
+              <a href="articulo.html" class="blog-leer-mas">Leer más</a>
+            </div>
+          </article>
+  
+          <!-- Artículo 3 -->
+          <article class="blog-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="blog-imagen-placeholder">
+              <div class="blog-placeholder-content"><p>Imagen de ingredientes</p></div>
+            </div>
+            <div class="blog-contenido">
+              <div class="blog-categoria">Ingredientes</div>
+              <h3>La magia de la espirulina</h3>
+              <p>Conoce todos los beneficios de este superalimento que incluimos en nuestro Green Yogurt.</p>
+              <div class="blog-meta">
+                <span class="blog-fecha">10 Mar 2024</span>
+                <span class="blog-tiempo">6 min lectura</span>
+              </div>
+              <a href="articulo.html" class="blog-leer-mas">Leer más</a>
+            </div>
+          </article>
+
+          <!-- Artículo 4 (Nuevo) -->
+          <article class="blog-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="blog-imagen-placeholder">
+              <div class="blog-placeholder-content"><p>Imagen del artículo</p></div>
+            </div>
+            <div class="blog-contenido">
+              <div class="blog-categoria">Bienestar</div>
+              <h3>5 Mitos sobre las grasas saludables</h3>
+              <p>Derribamos mitos comunes y te explicamos por qué las grasas del coco son tus aliadas.</p>
+              <div class="blog-meta">
+                <span class="blog-fecha">05 Mar 2024</span>
+                <span class="blog-tiempo">7 min lectura</span>
+              </div>
+              <a href="articulo.html" class="blog-leer-mas">Leer más</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // --- Lógica del Menú Hamburguesa ---
+    const menuToggle = document.getElementById('menu-toggle');
+    const mainNav = document.getElementById('main-nav');
+    const navOverlay = document.getElementById('nav-overlay');
+    const body = document.body;
+
+    function closeMenu() {
+      mainNav.classList.remove('nav-open');
+      menuToggle.classList.remove('nav-open');
+      body.classList.remove('no-scroll');
+    }
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = mainNav.classList.contains('nav-open');
+      if (isOpen) {
+        closeMenu();
+      } else {
+        mainNav.classList.add('nav-open');
+        menuToggle.classList.add('nav-open');
+        body.classList.add('no-scroll');
+      }
+    });
+
+    // Cerrar menú al hacer clic en un enlace
+    mainNav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+
+    // Cerrar menú al hacer clic en el overlay
+    navOverlay.addEventListener('click', closeMenu);
+    AOS.init({ duration: 800, easing: 'ease-in-out', once: true });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Artículo del Blog - Yogurt Alimentos Funcionales</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <style>
+    .articulo-section {
+      padding: 140px 0 100px;
+      background: var(--bg-white);
+    }
+    .articulo-container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .articulo-header h1 {
+      font-size: 3rem;
+      color: var(--primary-color);
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+    .articulo-meta {
+      display: flex;
+      gap: 20px;
+      color: var(--text-light);
+      margin-bottom: 30px;
+      font-size: 0.9rem;
+    }
+    .articulo-imagen {
+      width: 100%;
+      height: 400px;
+      border-radius: var(--border-radius);
+      overflow: hidden;
+      margin-bottom: 40px;
+      background: var(--bg-light);
+    }
+    .articulo-imagen img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .articulo-contenido p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: var(--text-dark);
+      margin-bottom: 25px;
+    }
+    .articulo-contenido h3 {
+      font-size: 1.8rem;
+      color: var(--primary-color);
+      margin: 40px 0 20px;
+    }
+    .btn-volver {
+      margin-top: 40px;
+      display: inline-block;
+      color: var(--primary-color);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .btn-volver:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="nav-overlay" id="nav-overlay"></div>
+
+  <header class="header">
+    <div class="header-container">
+      <div class="logo-container">
+        <a href="index.html">
+          <img src="logo - AlimentosFuncionales.png" alt="Yogurt Logo" class="logo" />
+        </a>
+      </div>
+      <nav class="nav" id="main-nav">
+        <a href="index.html#inicio">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="index.html#beneficios">Beneficios</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="index.html#nosotros">Nosotros</a>
+        <a href="index.html#contacto">Contacto</a>
+        <div class="cta-container-mobile">
+          <a href="https://wa.me/595972113955" class="cta-button" target="_blank">Pedir Ahora</a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <!-- Hamburger Menu Toggle -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+          <span class="hamburger"></span>
+        </button>
+        
+        <!-- No hay carrito en esta página, pero el botón CTA sí -->
+        <div class="cta-container cta-desktop">
+          <a href="https://wa.me/595972113955" class="cta-button" target="_blank">Pedir Ahora</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="articulo-section">
+      <div class="articulo-container" data-aos="fade-up">
+        <div class="articulo-header">
+          <h1>¿Por qué elegir yogurt funcional?</h1>
+          <div class="articulo-meta">
+            <span>Por: Macarena Lozada</span>
+            <span>Fecha: 15 Mar 2024</span>
+            <span>Lectura: 5 min</span>
+          </div>
+        </div>
+
+        <div class="articulo-imagen">
+          <!-- La imagen del artículo iría aquí, por ejemplo: <img src="imagen-articulo-1.jpg" alt="Yogurt funcional"> -->
+           <div class="blog-imagen-placeholder" style="height: 100%;"><div class="blog-placeholder-content"><p>Imagen principal del artículo</p></div></div>
+        </div>
+
+        <div class="articulo-contenido">
+          <p>En un mundo donde la alimentación consciente gana cada vez más terreno, los alimentos funcionales se posicionan como grandes aliados para nuestra salud. Pero, ¿qué hace que un yogurt sea "funcional" y por qué deberías incluirlo en tu dieta diaria? En este artículo, desvelamos los secretos detrás de nuestro yogurt y cómo puede transformar tu bienestar desde adentro.</p>
+          <p>Un alimento funcional es aquel que, además de sus propiedades nutritivas básicas, contiene componentes biológicamente activos que ofrecen beneficios para la salud y reducen el riesgo de sufrir enfermedades. En el caso de nuestro yogurt, el componente estrella son los <strong>probióticos</strong>.</p>
+          
+          <h3>El Poder de los Probióticos</h3>
+          <p>Los probióticos son microorganismos vivos que, cuando se administran en cantidades adecuadas, confieren un beneficio a la salud del huésped. Nuestro yogurt es una fuente rica de estas bacterias beneficiosas, que ayudan a equilibrar la flora intestinal. Un intestino sano es fundamental no solo para una buena digestión, sino también para un sistema inmunológico fuerte.</p>
+          <p>El consumo regular de probióticos puede ayudar a aliviar problemas digestivos como la hinchazón, el estreñimiento y mejorar la absorción de nutrientes. Además, un microbioma equilibrado está relacionado con una mejor salud mental, ya que el intestino es considerado nuestro "segundo cerebro".</p>
+
+          <a href="blog.html" class="btn-volver">← Volver a todos los artículos</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // --- Lógica del Menú Hamburguesa ---
+    const menuToggle = document.getElementById('menu-toggle');
+    const mainNav = document.getElementById('main-nav');
+    const navOverlay = document.getElementById('nav-overlay');
+    const body = document.body;
+
+    function closeMenu() {
+      mainNav.classList.remove('nav-open');
+      menuToggle.classList.remove('nav-open');
+      body.classList.remove('no-scroll');
+    }
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = mainNav.classList.contains('nav-open');
+      if (isOpen) {
+        closeMenu();
+      } else {
+        mainNav.classList.add('nav-open');
+        menuToggle.classList.add('nav-open');
+        body.classList.add('no-scroll');
+      }
+    });
+
+    // Cerrar menú al hacer clic en un enlace
+    mainNav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+
+    // Cerrar menú al hacer clic en el overlay
+    navOverlay.addEventListener('click', closeMenu);
+    AOS.init({ duration: 800, easing: 'ease-in-out', once: true });
+  </script>
+
+</body>
+</html>
